@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hudson Plumbing | 24/7 Emergency Plumber & Drain Services</title>
+    <style>
+        /* Modern Reset & Base Styles */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+        }
+
+        :root {
+            --primary: #0A2540; /* Premium Deep Navy */
+            --secondary: #639FAB; /* Trusting Soft Blue */
+            --accent: #FF6B35; /* Safety Orange for High-Conversion CTAs */
+            --light: #F4F7FA;
+            --dark: #1C2A38;
+        }
+
+        body {
+            background-color: #ffffff;
+            color: var(--dark);
+            line-height: 1.6;
+        }
+
+        /* Navigation Header */
+        header {
+            background: #ffffff;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .nav-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 15px 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 24px;
+            font-weight: 800;
+            color: var(--primary);
+            display: flex;
+            align-items: center;
+            gap: 5px;
+        }
+
+        .logo span {
+            color: var(--accent);
+        }
+
+        .nav-phone {
+            background: var(--primary);
+            color: white;
+            padding: 10px 20px;
+            border-radius: 5px;
+            text-decoration: none;
+            font-weight: 700;
+            font-size: 14px;
+            transition: 0.2s ease;
+        }
+
+        .nav-phone:hover {
+            background: var(--accent);
+        }
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(135deg, rgba(10, 37, 64, 0.95), rgba(28, 42, 56, 0.9)), url('https://images.unsplash.com/photo-1581094288338-2314dddb7ece?auto=format&fit=crop&w=1200&q=80') no-repeat center center/cover;
+            color: white;
+            padding: 100px 20px;
+            text-align: center;
+        }
+
+        .hero-content {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .hero-tag {
+            background: var(--accent);
+            color: white;
+            padding: 6px 16px;
+            border-radius: 50px;
+            font-size: 14px;
+            font-weight: 700;
+            display: inline-block;
+            margin-bottom: 20px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .hero h1 {
+            font-size: 42px;
+            font-weight: 800;
+            line-height: 1.2;
+            margin-bottom: 20px;
+        }
+
+        .hero p {
+            font-size: 18px;
+            color: #E2E8F0;
+            margin-bottom: 35px;
+        }
+
+        .cta-btn {
+            background: var(--accent);
+            color: white;
+            padding: 16px 36px;
+            border-radius: 5px;
+            text-decoration: none;
+            font-size: 18px;
+            font-weight: 700;
+            display: inline-block;
+            box-shadow: 0 4px 15px rgba(255, 107, 53, 0.4);
+            transition: transform 0.2s, background 0.2s;
+        }
+
+        .cta-btn:hover {
+            transform: translateY(-2px);
+            background: #e55a2b;
+        }
+
+        /* Trust Badge Bar */
+        .trust-bar {
+            background: var(--light);
+            padding: 20px;
+            text-align: center;
+            border-bottom: 1px solid #E2E8F0;
+        }
+
+        .trust-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: center;
+            gap: 40px;
+            flex-wrap: wrap;
+            font-weight: 600;
+            color: #4A5568;
+        }
+
+        .trust-item {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        /* Services Section */
+        .services {
+            max-width: 1200px;
+            margin: 80px auto;
+            padding: 0 20px;
+        }
+
+        .section-title {
+            text-align: center;
+            margin-bottom: 50px;
+        }
+
+        .section-title h2 {
+            font-size: 32px;
+            color: var(--primary);
+            font-weight: 800;
+        }
+
+        .section-title p {
+            color: #718096;
+            margin-top: 10px;
+        }
+
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+
+        .service-card {
+            background: #ffffff;
+            border: 1px solid #E2E8F0;
+            border-radius: 8px;
+            padding: 30px;
+            transition: box-shadow 0.3s;
+        }
+
+        .service-card:hover {
+            box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+        }
+
+        .service-icon {
+            font-size: 36px;
+            margin-bottom: 15px;
+        }
+
+        .service-card h3 {
+            font-size: 20px;
+            color: var(--primary);
+            margin-bottom: 12px;
+            font-weight: 700;
+        }
+
+        .service-card p {
+            color: #4A5568;
+            font-size: 15px;
+        }
+
+        /* The Guarantee Banner */
+        .guarantee {
+            background: var(--primary);
+            color: white;
+            padding: 60px 20px;
+            text-align: center;
+        }
+
+        .guarantee-content {
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        .guarantee h2 {
+            font-size: 28px;
+            margin-bottom: 15px;
+            color: #ffffff;
+        }
+
+        /* Floating Call Button for Mobile Conversion */
+        .floating-call {
+            position: fixed;
+            bottom: 20px;
+            left: 20px;
+            right: 20px;
+            background: #25D366; /* Green for urgency/calling */
+            color: white;
+            text-align: center;
+            padding: 15px;
+            border-radius: 8px;
+            font-weight: 700;
+            text-decoration: none;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.2);
+            z-index: 999;
+            display: none;
+        }
+
+        /* Mobile Optimization Media Queries */
+        @media (max-width: 768px) {
+            .hero h1 { font-size: 32px; }
+            .hero p { font-size: 16px; }
+            .nav-phone { display: none; } /* Hide layout block top-right button on tiny screens */
+            .floating-call { display: block; } /* Bring up full thumb-friendly CTA instead */
+            .services { margin: 40px auto; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header / Navbar -->
+    <header>
+        <div class="nav-container">
+            <div class="logo">💧 Hudson<span>Plumbing</span></div>
+            <a href="tel:5551234567" class="nav-phone">📞 (555) 123-4567</a>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <div class="hero-tag">🚨 24/7 Live Emergency Service</div>
+            <h1>Burst Pipe? Clogged Drain? We'll Be There In 45 Minutes.</h1>
+            <p>Fast, transparent, and affordable residential plumbing services in your local area. No hidden fees, just master craftsmanship when you need it most.</p>
+            <a href="tel:5551234567" class="cta-btn">Call Now: (555) 123-4567</a>
+        </div>
+    </section>
+
+    <!-- Trust Badges -->
+    <section class="trust-bar">
+        <div class="trust-container">
+            <div class="trust-item">⭐ 5.0 Rated on Google Maps</div>
+            <div class="trust-item">🛡️ Fully Licensed & Insured</div>
+            <div class="trust-item">⏱️ No Extra Fees On Weekends</div>
+        </div>
+    </section>
+
+    <!-- Core Services Grid -->
+    <section class="services">
+        <div class="section-title">
+            <h2>Our Professional Plumbing Services</h2>
+            <p>No job is too big or too small for our local expert fleet.</p>
+        </div>
+        <div class="services-grid">
+            <div class="service-card">
+                <div class="service-icon">⚡</div>
+                <h3>Emergency Repairs</h3>
+                <p>Burst pipes, active flooding, leaking valves, or broken main lines. We arrive fully equipped to stop the damage instantly.</p>
+            </div>
+            <div class="service-card">
+                <div class="service-icon">🪠</div>
+                <h3>Drain Cleaning</h3>
+                <p>Stubborn clogs, slow drains, or sewer backups. We use modern hydro-jetting technology to clear lines safely and completely.</p>
+            </div>
+            <div class="service-card">
+                <div class="service-icon">🔥</div>
+                <h3>Water Heaters</h3>
+                <p>No hot water? We specialize in rapid repair, maintenance, and complete replacements for traditional tank and modern tankless units.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- The 100% Guarantee Block -->
+    <section class="guarantee">
+        <div class="guarantee-content">
+            <h2>The Hudson 100% Satisfaction Guarantee</h2>
+            <p>If a repair or installation isn't functioning exactly how it's supposed to, we will come back out and fix it entirely on our own dime. We treat your home like our own.</p>
+        </div>
+    </section>
+
+    <!-- Floating Mobile Target Call-to-Action -->
+    <a href="tel:5551234567" class="floating-call">📞 Tap To Call Dispatch Now</a>
+
+    <!-- PLACE YOUR AI CHATBOT EMBED SCRIPT BELOW THIS LINE -->
+    <!-- (When you sign up for an AI widget tool, paste their code block right here) -->
+
+</body>
+</html>
